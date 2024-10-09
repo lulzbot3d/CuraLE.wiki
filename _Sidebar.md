@@ -19,12 +19,10 @@
     * [UltiMaker Account](https://github.com/Ultimaker/Cura/wiki/SDK-account)
     * [Backups](https://github.com/Ultimaker/Cura/wiki/SDK-backups)
 -->
-<!--
-* Printers
+* **Printers**
   * [Adding New Printers](Adding-New-Printers)
-  * [Definition Files](https://github.com/Ultimaker/Cura/wiki/Definition-Files-Explained)
-  * [Start/End G-Code](https://github.com/Ultimaker/Cura/wiki/Start-End-G%E2%80%90Code)
--->
+  * [Definition Files](Definition-Files-Explained)
+  * [Start/End G-Code](Start-End-G-Code)
 <!-- I do not believe we'll include the translations page
 * Translations
   * [Translating Cura](https://github.com/Ultimaker/Cura/wiki/Translating-Cura)
