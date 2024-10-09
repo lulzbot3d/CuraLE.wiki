@@ -1,12 +1,14 @@
 # Navigation
 
 * [Welcome](https://github.com/lulzbot3d/CuraLE/wiki)
-<!--* [Getting Started](https://github.com/Ultimaker/Cura/wiki/Getting-Started)
+* [Getting Started](https://github.com/lulzbot3d/CuraLE/wiki/Getting-Started)
+<!--
 * [Reporting An Issue](https://github.com/Ultimaker/Cura/wiki/Reporting)
-* Core Development
+-->
+* **Core Development**
   * [Project Overview](https://github.com/Ultimaker/Cura/wiki/Project-Overview)
-  * [Running from source](Running-Cura-from-Source)
-  * [Build Process](https://github.com/Ultimaker/Cura/wiki/Build-Process)
+  * [Running from Source](Running-Cura-from-Source)
+<!--  * [Build Process](https://github.com/Ultimaker/Cura/wiki/Build-Process)
   * [Build with Github Actions](https://github.com/Ultimaker/Cura/wiki/Build-With-Github-Actions)
 * Plugins & Material Packages
   * [Getting Started](https://github.com/Ultimaker/Cura/wiki/Plugins-And-Packages)
