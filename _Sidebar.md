@@ -8,8 +8,9 @@
 * **Core Development**
   * [Project Overview](Project-Overview)
   * [Running from Source](Running-CuraLE-from-Source)
-<!--  * [Build Process](https://github.com/Ultimaker/Cura/wiki/Build-Process)
-  * [Build with Github Actions](https://github.com/Ultimaker/Cura/wiki/Build-With-Github-Actions)
+  * [Build Process](Build-Process)
+  * [Build with Github Actions](Build-with-Github-Actions)
+<!--
 * Plugins & Material Packages
   * [Getting Started](https://github.com/Ultimaker/Cura/wiki/Plugins-And-Packages)
   * [Getting Your Material Package or Plugin On The Marketplace](https://github.com/Ultimaker/Cura/wiki/Creating-Packages-Plugins-For-The-Marketplace)
@@ -17,30 +18,44 @@
   * [CuraAPI](https://github.com/Ultimaker/Cura/wiki/CuraAPI)
     * [UltiMaker Account](https://github.com/Ultimaker/Cura/wiki/SDK-account)
     * [Backups](https://github.com/Ultimaker/Cura/wiki/SDK-backups)
+-->
+<!--
 * Printers
-  * [Adding New Printers](https://github.com/Ultimaker/Cura/wiki/Adding-new-machine-profiles-to-Cura)
+  * [Adding New Printers](Adding-New-Printers)
   * [Definition Files](https://github.com/Ultimaker/Cura/wiki/Definition-Files-Explained)
   * [Start/End G-Code](https://github.com/Ultimaker/Cura/wiki/Start-End-G%E2%80%90Code)
+-->
+<!-- I do not believe we'll include the translations page
 * Translations
   * [Translating Cura](https://github.com/Ultimaker/Cura/wiki/Translating-Cura)
+-->
+<!--
 * Best Practices
   * [QML Best Practices](https://github.com/Ultimaker/Cura/wiki/QML-Best-Practices)
   * [Python Code Style](https://github.com/Ultimaker/Cura/wiki/Python-Code-Style)
+-->
+<!--
 * Settings
   * [Profiles & Settings](https://github.com/Ultimaker/Cura/wiki/Profiles-&-Settings)
   * [Setting Properties](https://github.com/Ultimaker/Cura/wiki/Setting-Properties)
   * [Getting A Setting Value](https://github.com/Ultimaker/Cura/wiki/Getting-A-Setting-Value)
   * [Container Stacks](https://github.com/Ultimaker/Cura/wiki/Container-Stacks)
   * [Glossary](https://github.com/Ultimaker/Cura/wiki/Settings-Glossary)
+-->
+<!--
 * 3D Scene
   * [Cura Scene Graph](https://github.com/Ultimaker/Cura/wiki/Cura-Scene-Graph)
   * [Operations & Operation Stack](https://github.com/Ultimaker/Cura/wiki/Operations)
   * [Build Volume](https://github.com/Ultimaker/Cura/wiki/Build-Volume)
   * [Tools](https://github.com/Ultimaker/Cura/wiki/Tools)
+-->
+<!--
 * Profiling
   * [Flame Profiler](https://github.com/Ultimaker/Cura/wiki/Profiling)
+-->
+<!--
 * Cura User Files
   * [Cura User Preferences & Settings Files](https://github.com/Ultimaker/Cura/wiki/Cura-Preferences-and-Settings-Locations)
-* GitHub Actions
-  * [Build with GitHub Actions In Depth](https://github.com/Ultimaker/Cura/wiki/GitHub-Actions-Building-In-Depth)
--->
+--->
+* **GitHub Actions**
+  * [Build with GitHub Actions In Depth](GitHub-Actions-Building-In-Depth)

@@ -2,7 +2,8 @@
 
 The instructions on this page will get you started developing CuraLE.
 
-:warning: UltiMaker is currently in the process of migrating all their workflows for Cura and its related repositories in order to use Conan V2 instead of Conan V1, which is now deprecated. At some point in the future, the following documented procedure will be updated on UltiMaker repos. This will then be integrated by LulzBot into the CuraLE forks. I will try to keep this documentation updated as it changes.
+:warning: UltiMaker is currently in the process of migrating all their workflows for Cura and its related repositories in order to use Conan V2 instead of Conan V1, which is now deprecated. :warning:
+:warning: At some point in the future, the following documented procedure will be updated on UltiMaker repos. This will then be integrated by LulzBot into the CuraLE forks. I will try to keep this documentation updated as it changes. :warning:
 
 ## Developing CuraLE
 
@@ -40,7 +41,7 @@ Here are some tips if you run into issues with conan.
 
 ## Developing UraniumLE in Parallel to CuraLE
 
-Note: Most links in this section are currently dead.
+> **Note:** Most links in this section are currently dead.
 
 1. First install the build requirements listed [here](https://github.com/lulzbot3d/UraniumLE/wiki/Building-And-Developing#system-requirements).
    1. If you have done this for CuraLE you should have all of the requirements already.
@@ -74,7 +75,7 @@ UltiMaker advises using PyCharm to develop CuraLE and UraniumLE in parallel. It 
 
 This section covers developing CuraEngineLE and CuraLE simultaneously.
 
-Please note many links in this section are currently dead.
+> **Note** many links in this section are currently dead.
 
 1. First install the build requirements listed [here](https://github.com/lulzbot3d/CuraEngineLE/wiki/Building-CuraEngineLE-From-Source#system-requirements).
 2. Then [clone CuraEngineLE](https://github.com/lulzbot3d/CuraEngineLE/wiki/Building-CuraEngineLE-From-Source#2-clone-curaenginele).
