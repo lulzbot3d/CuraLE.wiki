@@ -126,7 +126,7 @@ At a very high level, Curale's repositories interconnect as follows:
 [CuraLE_Resources License]: https://img.shields.io/github/license/lulzbot3d/CuraLE_Resources?style=for-the-badge&logoColor=white&logo=GNU
 
 [FDM_MaterialsLE Conan]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/FDM_MaterialsLE/conan-package.yml?branch=main&style=for-the-badge&logoColor=white&logo=Conan&label=Conan%20Package
-[FDM_MaterialsLE Validate]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/FDM_MaterialsLE/check-validate-profiles.yml?branch=main&style=for-the-badge&logoColor=white&logo=Conan&label=Validation
+[FDM_MaterialsLE Validate]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/FDM_MaterialsLE/check-validate-profiles.yml?branch=main&style=for-the-badge&logoColor=white&logo=github&label=Validation
 [FDM_MaterialsLE License]: https://img.shields.io/github/license/lulzbot3d/FDM_MaterialsLE?style=for-the-badge&logoColor=white&logo=creativecommons
 
 [libArcusLE Conan]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/libArcusLE/conan-package.yml?branch=main&style=for-the-badge&logoColor=white&logo=Conan&label=Conan%20Package
