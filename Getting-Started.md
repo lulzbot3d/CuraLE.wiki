@@ -2,9 +2,6 @@
 
 The instructions on this page will get you started developing CuraLE.
 
-:warning: UltiMaker is currently in the process of migrating all their workflows for Cura and its related repositories in order to use Conan V2 instead of Conan V1, which is now deprecated. :warning:
-:warning: At some point in the future, the following documented procedure will be updated on UltiMaker repos. This will then be integrated by LulzBot into the CuraLE forks. I will try to keep this documentation updated as it changes. :warning:
-
 ## Developing CuraLE
 
 UltiMaker advises using [PyCharm](https://www.jetbrains.com/products/compare/?product=pycharm&product=pycharm-ce), as they have created preset run configurations that will make getting started easier. There is a free community version available. However, development can also be done in your preferred IDE (I personally use [VSCode](https://code.visualstudio.com/)).
@@ -37,7 +34,7 @@ Here are some tips if you run into issues with conan.
 - Do not run conan install using `sudo`. This will mess up the permissions in your cache.
   - If you have installed using sudo, delete your cache.
 - Make sure you are not using our internal [conan repository](https://docs.conan.io/en/1.46/uploading_packages/remotes.html).
-  - Run this `conan remote remove cura-le`
+  - Run this `conan remote remove cura-le-conan2-private`
 
 ## Developing UraniumLE in Parallel to CuraLE
 
@@ -79,19 +76,20 @@ This section covers developing CuraEngineLE and CuraLE simultaneously.
 
 1. First install the build requirements listed [here](https://github.com/lulzbot3d/CuraEngineLE/wiki/Building-CuraEngineLE-From-Source#system-requirements).
 2. Then [clone CuraEngineLE](https://github.com/lulzbot3d/CuraEngineLE/wiki/Building-CuraEngineLE-From-Source#2-clone-curaenginele).
-3. [Build CuraEngineLE](https://github.com/lulzbot3d/CuraEngineLE/wiki/Building-CuraEngineLE-From-Source#3-install--build-curaenginele-release-or-debug)
+3. [Build CuraEngineLE](https://github.com/lulzbot3d/CuraEngineLE/wiki/Building-CuraEngineLE-From-Source#3-install--build-curaengine-release-or-debug)
    1. Most of the time you want to use Debug mode for the debugger.
 4. Run curale with the argument --external-backend or use the external backend run configuration in PyCharm.
 
    ![Running External Backend GIF](Resources/Cura-Running-External-Backend-Pycharm.gif)
 
 5. Start a slice in CuraLE
-6. Run `curaenginele connect 127.0.0.1:49674`
+6. Run `curaengine connect 127.0.0.1:49674`
 
 ### Troubleshooting Tips
 
 - If you are getting this error `[ERROR] Could not connect to the given address` the port may have changed due to a failed slice.
-  - Try incrementing the port number `curaenginele connect 127.0.0.1:49675`.
+  - Try incrementing the port number `curaengine connect 127.0.0.1:49675`.
   - You can find the port in the CuraLE logs `[MainThread] UM.Backend.Backend._onSocketStateChanged [185]: Backend connected on port 49674`
 - If you are getting this error `[ERROR] Trying to retrieve setting with no value given: 'setting_name_here'` you are using a branch of CuraLE that is out of sync with CuraEngineLE.
   - Make sure you are on the main branch for both projects or merge main into your working branches on both projects.
+The instructions on this page will get you started developing Cura.

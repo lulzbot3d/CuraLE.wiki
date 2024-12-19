@@ -8,7 +8,7 @@ It consists of roughly the following steps:
 
 1. Run `conan install curale ... -g PythonRunEnv ...` this will create a virtual Python environment from where it will install the `curale` conan package from our Artifactory and all of her dependencies.
 2. Activate the newly created Python environment and run `pyinstaller`. Which will create a standalone directory structure, containing the used Python modules and shared libraries, it will create an executable `Cura_LulzBot_Edition` from the `cura_app.py` and place it along the collected files.
-3. Those collected files are then packaged according to the scripts in the `package` folder, which are installed along-side step 1 and are operating system specific. They're also signed for MacOS and Linux; Windows requires a physical key.
+3. Those collected files are then packaged according to the scripts in the `package` folder, which are installed along-side step 1 and are operating system specific. They're also signed for macOS and Linux; Windows requires a physical key.
 4. The installer is then stored as a GitHub Action build Artifact to be downloaded.
 
 ## TLDR
@@ -17,7 +17,7 @@ Follow the steps below to prepare and create a CuraLE release.
 
 ### Setting up release branch
 
-1. Create release branch `<major>.<minor>` in: **CuraLE**, **UraniumLE**, **CuraEngineLE**, **FDM_MaterialsLE**, **CuraLEBinaryData** and other relevant repo's
+1. Create release branch `<major>.<minor>` in: **CuraLE**, **UraniumLE**, **CuraEngineLE**, **FDM_MaterialsLE**, **CuraLE_Binary_Data** and other relevant repo's
 
 2. Update `conandata.yml` in the above-mentioned release branches:
    1. `<major>.<minor>.<patch>-beta.1` (top entry)

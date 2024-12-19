@@ -88,7 +88,7 @@ Stores Material profiles. This is separated out and combined in our build proces
 
 ## Interplay
 
-At a very high level, Curale's repositories interconnect as follows:
+At a very high level, CuraLE's repositories interconnect as follows:
 
 ![Overview of interplay between repositories][Interplay]
 

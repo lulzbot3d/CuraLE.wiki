@@ -21,7 +21,7 @@ All dependencies are built, stored, and used in such away that interaction and '
 
 When you're working on CuraLE it could be needed to work on other repositories such as UraniumLE and/or CuraEngineLE in parallel. To this end, Conan allows you to put a package into [editable mode](https://docs.conan.io/en/latest/developing_packages/editable_packages.html). Instead of pointing to a Conan package in the local Conan cache, it will point to the working directory of the other repository.
 
-You can find out which version of a package is used by CuraLE by examining the `conandata.yml` file in the root directory of the repository. The specific data, including the version of a requirment is stored per version key, e.g. `curale/5.1.0-beta+1234` will use `curaenginele/latest@lulzbot/stable`
+You can find out which version of a package is used by CuraLE by examining the `conandata.yml` file in the root directory of the repository. The specific data, including the version of a requirment is stored per version key, e.g. `curale/5.1.0-beta+1234` will use `curaengine/latest@lulzbot/stable`
 
 Make sure CuraLE and her dependencies are cloned locally and are located in the same workspace directory.
 
@@ -37,10 +37,10 @@ workspace_root
 └─ pynest2dLE
 ```
 
-You can put a dependency, such as CuraEngineLE, into editable mode by executing the following command in the root directory of CuraEngineLE:
+You can put a dependency, such as CuraEngine, into editable mode by executing the following command in the root directory of CuraEngineLE:
 
 ```bash
-conan editable add . curaenginele/latest@lulzbot/stable
+conan editable add . curaengine/latest@lulzbot/stable
 ```
 
-If you then perform a new `conan install` command as usual (See: Initializing a Virtual Python Development Environment (All OSs)) the correct paths should be set for the CuraEngineLE dependency, and you should be able to develop for CuraLE and CuraEngineLE simultaneously.
+If you then perform a new `conan install` command as usual (See: Initializing a Virtual Python Development Environment (All OSs)) the correct paths should be set for the CuraEngine dependency, and you should be able to develop for CuraLE and CuraEngine simultaneously.

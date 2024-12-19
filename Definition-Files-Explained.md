@@ -105,6 +105,12 @@ Here, we'll use the Ultimaker 3 as an example. In a machine definition file, you
         # instead of using the default ones.
         "has_machine_quality": true,
 
+        # Whether the 3d-model of the machine has a(n elaborately) textured build-plate,
+        # that should be at least somewhat visible to the user.
+        # Note that not all textured 3d-models would need this,
+        # several printers have textured decals _above_ the build-plate.
+        "has_textured_buildplate": false,
+
         # The extruder definitions this machine has.
         # The names are the file names of your extruder definition files without (.def.json) file extensions.
         "machine_extruder_trains":
