@@ -55,7 +55,7 @@ There are also a number of repositories under our control that are not integral 
 
 Used for loading and writing 3MF files.
 
-### [libCharonLE] (Not Currently Used)
+### [libCharonLE]
 
 ![libCharonLE License]
 
@@ -111,7 +111,7 @@ At a very high level, CuraLE's repositories interconnect as follows:
 
 <!--------------------------Badges----------------------------->
 
-[CuraEngineLE Conan]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/CuraEngineLE/conan-package.yml?style=for-the-badge&logoColor=white&logo=Conan&label=Conan%20Package
+[CuraEngineLE Conan]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/CuraEngineLE/package.yml?style=for-the-badge&logoColor=white&logo=Conan&label=Conan%20Package
 [CuraEngineLE Test]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/CuraEngineLE/unit-test.yml?style=for-the-badge&logoColor=white&logo=Codacy&label=Unit%20Test
 [CuraEngineLE License]: https://img.shields.io/github/license/lulzbot3d/CuraEngineLE?style=for-the-badge&logoColor=white&logo=GNU
 

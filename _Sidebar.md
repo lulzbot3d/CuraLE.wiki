@@ -2,6 +2,7 @@
 
 * [Welcome](https://github.com/lulzbot3d/CuraLE/wiki)
 * [Getting Started](Getting-Started)
+* [Status of Repositories](Repo-Status)
 <!--
 * [Reporting An Issue](https://github.com/Ultimaker/Cura/wiki/Reporting)
 -->
