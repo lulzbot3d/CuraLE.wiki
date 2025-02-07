@@ -30,10 +30,6 @@
 
 ![Conan_LulzBot_Index Ulti]
 
-### [CuraEngineLE_Benchmarks]
-
-![CuraEngineLE_Benchmarks Ulti]
-
 ### [CuraEngineLE_gRPC_Definitions]
 
 ![CuraEngineLE_gRPC_Definitions Ulti]
@@ -54,12 +50,6 @@
 ### [CuraLE_Workflows]
 
 ![CuraLE_Workflows Ulti]
-
-### [FDM_MaterialsLE]
-
-![FDM_MaterialsLE Conan]
-![FDM_MaterialsLE Validate]
-![FDM_MaterialsLE Ulti]
 
 ### [libArcusLE]
 
@@ -112,14 +102,12 @@
 [Conan_LulzBot_Config]: https://github.com/lulzbot3d/Conan_LulzBot_Config
 [Conan_LulzBot_Index]: https://github.com/lulzbot3d/Conan_LulzBot_Index
 [CuraEngineLE]: https://github.com/lulzbot3d/CuraEngineLE
-[CuraEngineLE_Benchmarks]: https://github.com/lulzbot3d/CuraEngineLE_Benchmarks
 [CuraEngineLE_gRPC_Definitions]: https://github.com/lulzbot3d/CuraEngineLE_gRPC_Definitions
 [CuraEngineLE_Plugin_Infill_Generate]: https://github.com/lulzbot3d/CuraEngineLE_Plugin_Infill_Generate
 [CuraLE]: https://github.com/lulzbot3d/CuraLE
 [CuraLE_Binary_Data]: https://github.com/lulzbot3d/CuraLE_Binary_Data
 [CuraLE_Resources]: https://github.com/lulzbot3d/CuraLE_Resources
 [CuraLE_Workflows]: https://github.com/lulzbot3d/CuraLE_Workflows
-[FDM_MaterialsLE]: https://github.com/lulzbot3d/FDM_Materials
 [libArcusLE]: https://github.com/lulzbot3d/libArcusLE
 [libCharonLE]: https://github.com/lulzbot3d/libCharonLE
 [libnest2dLE]: https://github.com/lulzbot3d/libnest2dLE
@@ -141,8 +129,6 @@
 [CuraEngineLE Test]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/CuraEngineLE/unit-test.yml?style=for-the-badge&logoColor=white&logo=Codacy&label=Unit%20Test
 [CuraEngineLE Ulti]: https://img.shields.io/github/commits-difference/lulzbot3d/CuraEngineLE?base=main&head=ulti-main&style=for-the-badge&logoColor=white&logo=git&label=Commits%20Behind
 
-[CuraEngineLE_Benchmarks Ulti]: https://img.shields.io/github/commits-difference/lulzbot3d/CuraEngineLE_Benchmarks?base=main&head=ulti-main&style=for-the-badge&logoColor=white&logo=git&label=Commits%20Behind
-
 [CuraEngineLE_gRPC_Definitions Ulti]: https://img.shields.io/github/commits-difference/lulzbot3d/CuraEngineLE_gRPC_Definitions?base=main&head=ulti-main&style=for-the-badge&logoColor=white&logo=git&label=Commits%20Behind
 
 [CuraEngineLE_Plugin_Infill_Generate Ulti]: https://img.shields.io/github/commits-difference/lulzbot3d/CuraEngineLE_Plugin_Infill_Generate?base=main&head=ulti-main&style=for-the-badge&logoColor=white&logo=git&label=Commits%20Behind
@@ -157,10 +143,6 @@
 [CuraLE_Resources Conan]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/CuraLE_Resources/conan-package.yml?branch=main&style=for-the-badge&logoColor=white&logo=Conan&label=Conan%20Package
 
 [CuraLE_Workflows Ulti]: https://img.shields.io/github/commits-difference/lulzbot3d/CuraLE_Workflows?base=main&head=ulti-main&style=for-the-badge&logoColor=white&logo=git&label=Commits%20Behind
-
-[FDM_MaterialsLE Conan]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/FDM_MaterialsLE/conan-package.yml?branch=main&style=for-the-badge&logoColor=white&logo=Conan&label=Conan%20Package
-[FDM_MaterialsLE Validate]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/FDM_MaterialsLE/check-validate-profiles.yml?branch=main&style=for-the-badge&logoColor=white&logo=github&label=Validation
-[FDM_MaterialsLE Ulti]: https://img.shields.io/github/commits-difference/lulzbot3d/FDM_MaterialsLE?base=main&head=ulti-main&style=for-the-badge&logoColor=white&logo=git&label=Commits%20Behind
 
 [libArcusLE Conan]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/libArcusLE/conan-package.yml?branch=main&style=for-the-badge&logoColor=white&logo=Conan&label=Conan%20Package
 [libArcusLE Ulti]: https://img.shields.io/github/commits-difference/lulzbot3d/libArcusLE?base=main&head=ulti-main&style=for-the-badge&logoColor=white&logo=git&label=Commits%20Behind
