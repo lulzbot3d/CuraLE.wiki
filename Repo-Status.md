@@ -94,7 +94,8 @@
 
 ### [SynsepalumDulcificumLE]
 
-![SynsepalumDulcificumLE Conan]
+![SynsepalumDulcificumLE Package]
+![SynsepalumDulcificumLE Test]
 ![SynsepalumDulcificumLE Ulti]
 
 <!--------------------------Repos------------------------------>
@@ -150,11 +151,11 @@
 [libCharonLE Ulti]: https://img.shields.io/github/commits-difference/lulzbot3d/libCharonLE?base=main&head=ulti-main&style=for-the-badge&logoColor=white&logo=git&label=Commits%20Behind
 
 [libnest2dLE Conan]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/libnest2dLE/conan-package.yml?branch=main&style=for-the-badge&logoColor=white&logo=Conan&label=Conan%20Package
-[libnest2dLE Test]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/libnest2dLE/unit-test.yml?branch=main&style=for-the-badge&logoColor=white&logo=Conan&label=Unit%20Test
+[libnest2dLE Test]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/libnest2dLE/unit-test.yml?branch=main&style=for-the-badge&logoColor=white&logo=Codacy&label=Unit%20Test
 [libnest2dLE Ulti]: https://img.shields.io/github/commits-difference/lulzbot3d/libnest2dLE?base=main&head=ulti-main&style=for-the-badge&logoColor=white&logo=git&label=Commits%20Behind
 
 [libSavitarLE Conan]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/libSavitarLE/conan-package.yml?branch=main&style=for-the-badge&logoColor=white&logo=Conan&label=Conan%20Package
-[libSavitarLE Test]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/libSavitarLE/unit-test.yml?branch=main&style=for-the-badge&logoColor=white&logo=Conan&label=Unit%20Test
+[libSavitarLE Test]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/libSavitarLE/unit-test.yml?branch=main&style=for-the-badge&logoColor=white&logo=Codacy&label=Unit%20Test
 [libSavitarLE Ulti]: https://img.shields.io/github/commits-difference/lulzbot3d/libSavitarLE?base=main&head=ulti-main&style=for-the-badge&logoColor=white&logo=git&label=Commits%20Behind
 
 [pyArcusLE Conan]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/pyArcusLE/conan-package.yml?branch=main&style=for-the-badge&logoColor=white&logo=Conan&label=Conan%20Package
@@ -169,7 +170,8 @@
 [ScriptaLE Conan]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/ScriptaLE/conan-package.yml?branch=main&style=for-the-badge&logoColor=white&logo=Conan&label=Conan%20Package
 [ScriptaLE Ulti]: https://img.shields.io/github/commits-difference/lulzbot3d/ScriptaLE?base=main&head=ulti-main&style=for-the-badge&logoColor=white&logo=git&label=Commits%20Behind
 
-[SynsepalumDulcificumLE Conan]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/SynsepalumDulcificumLE/conan-package.yml?branch=main&style=for-the-badge&logoColor=white&logo=Conan&label=Conan%20Package
+[SynsepalumDulcificumLE Package]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/SynsepalumDulcificumLE/package.yml?branch=main&style=for-the-badge&logoColor=white&logo=npm&label=Package
+[SynsepalumDulcificumLE Test]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/SynsepalumDulcificumLE/unit-test.yml?branch=main&style=for-the-badge&logoColor=white&logo=Codacy&label=Unit%20Test
 [SynsepalumDulcificumLE Ulti]: https://img.shields.io/github/commits-difference/lulzbot3d/SynsepalumDulcificumLE?base=main&head=ulti-main&style=for-the-badge&logoColor=white&logo=git&label=Commits%20Behind
 
 [UraniumLE Conan]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/UraniumLE/conan-package.yml?style=for-the-badge&logoColor=white&logo=Conan&label=Conan%20Package
