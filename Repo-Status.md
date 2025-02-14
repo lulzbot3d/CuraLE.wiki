@@ -43,10 +43,6 @@
 ![CuraLE_Binary_Data Conan]
 ![CuraLE_Binary_Data Ulti]
 
-### [CuraLE_Resources]
-
-![CuraLE_Resources Conan]
-
 ### [CuraLE_Workflows]
 
 ![CuraLE_Workflows Ulti]
@@ -107,7 +103,6 @@
 [CuraEngineLE_Plugin_Infill_Generate]: https://github.com/lulzbot3d/CuraEngineLE_Plugin_Infill_Generate
 [CuraLE]: https://github.com/lulzbot3d/CuraLE
 [CuraLE_Binary_Data]: https://github.com/lulzbot3d/CuraLE_Binary_Data
-[CuraLE_Resources]: https://github.com/lulzbot3d/CuraLE_Resources
 [CuraLE_Workflows]: https://github.com/lulzbot3d/CuraLE_Workflows
 [libArcusLE]: https://github.com/lulzbot3d/libArcusLE
 [libCharonLE]: https://github.com/lulzbot3d/libCharonLE
@@ -140,8 +135,6 @@
 
 [CuraLE_Binary_Data Conan]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/CuraLE_Binary_Data/conan-package.yml?branch=main&style=for-the-badge&logoColor=white&logo=Conan&label=Conan%20Package
 [CuraLE_Binary_Data Ulti]: https://img.shields.io/github/commits-difference/lulzbot3d/CuraLE_Binary_Data?base=main&head=ulti-main&style=for-the-badge&logoColor=white&logo=git&label=Commits%20Behind
-
-[CuraLE_Resources Conan]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/CuraLE_Resources/conan-package.yml?branch=main&style=for-the-badge&logoColor=white&logo=Conan&label=Conan%20Package
 
 [CuraLE_Workflows Ulti]: https://img.shields.io/github/commits-difference/lulzbot3d/CuraLE_Workflows?base=main&head=ulti-main&style=for-the-badge&logoColor=white&logo=git&label=Commits%20Behind
 
