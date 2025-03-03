@@ -32,10 +32,12 @@
 
 ### [CuraEngineLE_gRPC_Definitions]
 
+![CuraEngineLE_gRPC_Definitions Conan]
 ![CuraEngineLE_gRPC_Definitions Ulti]
 
 ### [CuraEngineLE_Plugin_Infill_Generate]
 
+![CuraEngineLE_Plugin_Infill_Generate Conan]
 ![CuraEngineLE_Plugin_Infill_Generate Ulti]
 
 ### [CuraLE_Binary_Data]
@@ -125,8 +127,10 @@
 [CuraEngineLE Test]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/CuraEngineLE/unit-test.yml?style=for-the-badge&logoColor=white&logo=Codacy&label=Unit%20Test
 [CuraEngineLE Ulti]: https://img.shields.io/github/commits-difference/lulzbot3d/CuraEngineLE?base=main&head=ulti-main&style=for-the-badge&logoColor=white&logo=git&label=Commits%20Behind
 
+[CuraEngineLE_gRPC_Definitions Conan]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/CuraEngineLE_gRPC_Definitions/conan-package.yml?style=for-the-badge&logoColor=white&logo=git&label=Conan%20Package
 [CuraEngineLE_gRPC_Definitions Ulti]: https://img.shields.io/github/commits-difference/lulzbot3d/CuraEngineLE_gRPC_Definitions?base=main&head=ulti-main&style=for-the-badge&logoColor=white&logo=git&label=Commits%20Behind
 
+[CuraEngineLE_Plugin_Infill_Generate Conan]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/CuraEngineLE_Plugin_Infill_Generate/conan-package.yml?style=for-the-badge&logoColor=white&logo=git&label=Conan%20Package
 [CuraEngineLE_Plugin_Infill_Generate Ulti]: https://img.shields.io/github/commits-difference/lulzbot3d/CuraEngineLE_Plugin_Infill_Generate?base=main&head=ulti-main&style=for-the-badge&logoColor=white&logo=git&label=Commits%20Behind
 
 [CuraLE Conan]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/CuraLE/conan-package.yml?branch=main&style=for-the-badge&logoColor=white&logo=Conan&label=Conan%20Package
