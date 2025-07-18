@@ -176,6 +176,10 @@
 [libSavitarLE Ulti]: https://img.shields.io/github/commits-difference/lulzbot3d/libSavitarLE?base=main&head=ulti-main&style=for-the-badge&logoColor=white&logo=git&label=Commits%20Behind
 [libSavitarLE Activity]: https://img.shields.io/github/commit-activity/w/Ultimaker/libSavitar/main?style=for-the-badge&color=purple&logoColor=white&logo=googleanalytics&label=Upstream%20Activity
 
+[libUvulaLE Conan]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/libUvulaLE/conan-package.yml?branch=main&style=for-the-badge&logoColor=white&logo=Conan&label=Conan%20Package
+[libUvulaLE Ulti]: https://img.shields.io/github/commits-difference/lulzbot3d/libUvulaLE?base=main&head=ulti-main&style=for-the-badge&logoColor=white&logo=git&label=Commits%20Behind
+[libUvulaLE Activity]: https://img.shields.io/github/commit-activity/w/Ultimaker/libUvula/main?style=for-the-badge&color=purple&logoColor=white&logo=googleanalytics&label=Upstream%20Activity
+
 [pyArcusLE Conan]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/pyArcusLE/conan-package.yml?branch=main&style=for-the-badge&logoColor=white&logo=Conan&label=Conan%20Package
 [pyArcusLE Ulti]: https://img.shields.io/github/commits-difference/lulzbot3d/pyArcusLE?base=main&head=ulti-main&style=for-the-badge&logoColor=white&logo=git&label=Commits%20Behind
 [pyArcusLE Activity]: https://img.shields.io/github/commit-activity/w/Ultimaker/pyArcus/main?style=for-the-badge&color=purple&logoColor=white&logo=googleanalytics&label=Upstream%20Activity
