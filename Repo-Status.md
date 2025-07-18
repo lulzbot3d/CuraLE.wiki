@@ -77,6 +77,12 @@
 ![libSavitarLE Ulti]
 ![libSavitarLE Activity]
 
+### [libUvulaLE]
+
+![libUvulaLE Conan]
+![libUvulaLE Ulti]
+![libUvulaLE Activity]
+
 ### [pyArcusLE]
 
 ![pyArcusLE Conan]
@@ -122,6 +128,7 @@
 [libCharonLE]: https://github.com/lulzbot3d/libCharonLE
 [libnest2dLE]: https://github.com/lulzbot3d/libnest2dLE
 [libSavitarLE]: https://github.com/lulzbot3d/libSavitarLE
+[libUvulaLE]: https://github.com/lulzbot3d/libUvulaLE
 [pyArcusLE]: https://github.com/lulzbot3d/pyArcusLE
 [pynest2dLE]: https://github.com/lulzbot3d/pynest2dLE
 [pySavitarLE]: https://github.com/lulzbot3d/pySavitarLE
