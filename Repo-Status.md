@@ -114,6 +114,20 @@
 ![SynsepalumDulcificumLE Ulti]
 ![SynsepalumDulcificumLE Activity]
 
+## Plugins
+
+### [CuraLE_Plugin_Sidebar_GUI]
+
+![CuraLE_Plugin_Sidebar_GUI Upstream]
+![CuraLE_Plugin_Sidebar_GUI Activity]
+
+### [CuraLE_Plugin_Tabbed_Settings]
+
+![CuraLE_Plugin_Tabbed_Settings Upstream]
+![CuraLE_Plugin_Tabbed_Settings Activity]
+
+
+
 <!--------------------------Repos------------------------------>
 
 [Conan_LulzBot_Config]: https://github.com/lulzbot3d/Conan_LulzBot_Config
@@ -123,6 +137,8 @@
 [CuraEngineLE_Plugin_Infill_Generate]: https://github.com/lulzbot3d/CuraEngineLE_Plugin_Infill_Generate
 [CuraLE]: https://github.com/lulzbot3d/CuraLE
 [CuraLE_Binary_Data]: https://github.com/lulzbot3d/CuraLE_Binary_Data
+[CuraLE_Plugin_Sidebar_GUI]: https://github.com/lulzbot3d/CuraLE_Plugin_Sidebar_GUI
+[CuraLE_Plugin_Tabbed_Settings]: https://github.com/lulzbot3d/CuraLE_Plugin_Tabbed_Settings
 [CuraLE_Workflows]: https://github.com/lulzbot3d/CuraLE_Workflows
 [libArcusLE]: https://github.com/lulzbot3d/libArcusLE
 [libCharonLE]: https://github.com/lulzbot3d/libCharonLE
@@ -162,6 +178,12 @@
 [CuraLE_Binary_Data Conan]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/CuraLE_Binary_Data/conan-package.yml?branch=main&style=for-the-badge&logoColor=white&logo=Conan&label=Conan%20Package
 [CuraLE_Binary_Data Ulti]: https://img.shields.io/github/commits-difference/lulzbot3d/CuraLE_Binary_Data?base=main&head=ulti-main&style=for-the-badge&logoColor=white&logo=git&label=Commits%20Behind
 [CuraLE_Binary_Data Activity]: https://img.shields.io/github/commit-activity/w/Ultimaker/cura-binary-data/main?style=for-the-badge&color=purple&logoColor=white&logo=googleanalytics&label=Upstream%20Activity
+
+[CuraLE_Plugin_Sidebar_GUI Upstream]: https://img.shields.io/github/commits-difference/lulzbot3d/CuraLE_Plugin_Sidebar_GUI?base=main&head=upstream&style=for-the-badge&logoColor=white&logo=git&label=Commits%20Behind
+[CuraLE_Plugin_Sidebar_GUI Activity]: https://img.shields.io/github/commit-activity/w/fieldOfView/Cura-SidebarGUIPlugin/release?style=for-the-badge&color=purple&logoColor=white&logo=googleanalytics&label=Upstream%20Activity
+
+[CuraLE_Plugin_Tabbed_Settings Upstream]: https://img.shields.io/github/commits-difference/lulzbot3d/CuraLE_Plugin_Tabbed_Settings?base=main&head=upstream&style=for-the-badge&logoColor=white&logo=git&label=Commits%20Behind
+[CuraLE_Plugin_Tabbed_Settings Activity]: https://img.shields.io/github/commit-activity/w/fieldOfView/Cura-TabbedSettingsPlugin/release?style=for-the-badge&color=purple&logoColor=white&logo=googleanalytics&label=Upstream%20Activity 
 
 [CuraLE_Workflows Ulti]: https://img.shields.io/github/commits-difference/lulzbot3d/CuraLE_Workflows?base=main&head=ulti-main&style=for-the-badge&logoColor=white&logo=git&label=Commits%20Behind
 [CuraLE_Workflows Activity]: https://img.shields.io/github/commit-activity/w/Ultimaker/cura-workflows/main?style=for-the-badge&color=purple&logoColor=white&logo=googleanalytics&label=Upstream%20Activity
