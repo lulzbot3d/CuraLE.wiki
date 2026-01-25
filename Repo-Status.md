@@ -195,7 +195,7 @@
 [libCharonLE Ulti]: https://img.shields.io/github/commits-difference/lulzbot3d/libCharonLE?base=main&head=ulti-main&style=for-the-badge&logoColor=white&logo=git&label=Commits%20Behind
 [libCharonLE Activity]: https://img.shields.io/github/commit-activity/w/Ultimaker/libCharon/main?style=for-the-badge&color=purple&logoColor=white&logo=googleanalytics&label=Upstream%20Activity
 
-[libnest2dLE Conan]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/libnest2dLE/conan-package.yml?branch=main&style=for-the-badge&logoColor=white&logo=Conan&label=Conan%20Package
+[libnest2dLE Conan]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/libnest2dLE/package.yml?branch=main&style=for-the-badge&logoColor=white&logo=Conan&label=Package
 [libnest2dLE Test]: https://img.shields.io/github/actions/workflow/status/lulzbot3d/libnest2dLE/unit-test.yml?branch=main&style=for-the-badge&logoColor=white&logo=Codacy&label=Unit%20Test
 [libnest2dLE Ulti]: https://img.shields.io/github/commits-difference/lulzbot3d/libnest2dLE?base=main&head=ulti-main&style=for-the-badge&logoColor=white&logo=git&label=Commits%20Behind
 [libnest2dLE Activity]: https://img.shields.io/github/commit-activity/w/Ultimaker/libnest2d/main?style=for-the-badge&color=purple&logoColor=white&logo=googleanalytics&label=Upstream%20Activity
